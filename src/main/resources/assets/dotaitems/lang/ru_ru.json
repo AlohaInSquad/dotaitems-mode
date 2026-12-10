@@ -1,0 +1,6 @@
+{
+  "item.dotaitems.blink_dagger": "Кинжал телепортации",
+  "item.dotaitems.blink_dagger.locked": "Нельзя телепортироваться во время получения урона!",
+  "item.dotaitems.blink_dagger.desc": "Телепортирует вас туда, куда вы смотрите.",
+  "item.dotaitems.blink_dagger.stats": "Дальность: %s бл. | Перезарядка: %s сек. | Блок. урона: %s сек."
+}
