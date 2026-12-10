@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "dotaitems",
+  "version": "${version}",
+  "name": "Dota Items",
+  "description": "Adds Dota 2 inspired items to Minecraft",
+  "authors": [
+    "YourName"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/dotaitems/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.dotaitems.DotaItemsMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.14.21",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
