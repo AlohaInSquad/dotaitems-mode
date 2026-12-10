@@ -1,0 +1,6 @@
+{
+  "item.dotaitems.blink_dagger": "Blink Dagger",
+  "item.dotaitems.blink_dagger.locked": "Cannot blink while taking damage!",
+  "item.dotaitems.blink_dagger.desc": "Teleports you to where you are looking.",
+  "item.dotaitems.blink_dagger.stats": "Range: %s blocks | Cooldown: %ss | Lock: %ss"
+}
